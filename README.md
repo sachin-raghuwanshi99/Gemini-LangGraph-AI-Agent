@@ -36,7 +36,7 @@ AI Agent/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Gemini-LangGraph-AI-Agent.git
+git clone https://github.com/sachin-raghuwanshi99/Gemini-LangGraph-AI-Agent
 cd Gemini-LangGraph-AI-Agent
 ```
 
