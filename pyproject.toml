@@ -1,0 +1,23 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sachin Raghuwanshi", email = "raghuwanshisachin887@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.7.1",
+    "langchain-google-genai>=4.6.1",
+    "langchain-openai>=1.8.11",
+    "langgraph>=1.3.6",
+    "python-dotenv>=1.2.5",
+]
+
+[project.scripts]
+ai-agent = "ai_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
